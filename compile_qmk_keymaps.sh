@@ -36,7 +36,7 @@ qmk compile -c -j 0 -kb cannonkeys/moment -km nug # Moment *1
 qmk compile -c -j 0 -kb noxary/vulcan -km nug # noxary vulcan *1
 qmk compile -c -j 0 -kb noxary/260 -km nug # noxary x60r *1
 qmk compile -c -j 0 -kb ai03/polaris -km nug # polaris *1
-qmk compile -c -j 0 -kb westfoxtrot/prophet -km nug # prophet *1
+qmk compile -c -j 0 -kb wilba_tech/wt60_d -km nug # prophet *1
 qmk compile -c -j 0 -kb xelus/rs60/rev2_1 -km nug # rs60 *1
 qmk compile -c -j 0 -kb daji/seis_cero -km nug # seis cero *1
 qmk compile -c -j 0 -kb wilba_tech/wt60_c -km nug # tx60 *1

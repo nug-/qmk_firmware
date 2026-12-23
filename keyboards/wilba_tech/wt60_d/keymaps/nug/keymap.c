@@ -147,6 +147,28 @@ tap_dance_action_t tap_dance_actions[] = {
   [TCAP] = ACTION_TAP_DANCE_FN_ADVANCED(NULL, x_finished, x_reset),
 };
 
+void keyboard_pre_init_user(void) {
+  setPinOutput(F1); // caps
+}
+
+layer_state_t layer_state_set_user(layer_state_t state) {
+  switch (get_highest_layer(state)) {
+    case _L1:
+      break;
+    case _L2:
+//      backlight_enable();
+      break;
+    case _L3:
+      writePinHigh(F1);
+      break;
+    default:
+//      backlight_disable();
+      writePinLow(F1);
+      break;
+  }
+  return state;
+}
+
 bool get_hold_on_other_key_press(uint16_t keycode, keyrecord_t *record) {
     switch (keycode) {
         case RCTL_RA:
